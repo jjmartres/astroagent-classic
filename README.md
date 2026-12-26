@@ -7,6 +7,9 @@
 
 <p align="center"><a href="https://jjmartres.github.io/astroagent/">Website</a> · <a href="https://jjmartres.github.io/astroagent/fr/">Français</a> · <a href="https://jjmartres.github.io/astroagent/es/">Español</a> · <a href="https://jjmartres.github.io/astroagent/it/">Italiano</a></p>
 
+> [!IMPORTANT]
+> **Archived.** astroagent as a Claude Code plugin (0.1.0 to 0.10.0), kept as it was and no longer maintained. astroagent continues as a PixInsight module: [jjmartres/astroagent](https://github.com/jjmartres/astroagent).
+
 # astroagent
 
 Agent skills to process astrophotography campaigns, shot with your rig, described once in an equipment profile (built and tested on mine: Askar 91F, ZWO ASI585MC Air, Askar D1/D2 dual-band filters), from the **Nebulis** library, or from plain folders of lights and calibration frames, to a finished image in **PixInsight**, with an AI agent (Claude Code or OpenCode) that proposes every stage and waits for your approval, or, in autonomous mode, runs on its own up to the decisions of taste.
